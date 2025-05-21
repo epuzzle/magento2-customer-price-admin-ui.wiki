@@ -1,0 +1,1 @@
+How to create a new collector type?
